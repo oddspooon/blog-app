@@ -1,0 +1,4 @@
+blog-app
+Copyright 2026 Brian Hyun
+
+The third-party dependencies committed under node_modules/ are not covered by this repository's Apache-2.0 license. They remain under their respective licenses, preserved in those directories.
